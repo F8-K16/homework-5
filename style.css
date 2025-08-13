@@ -1,0 +1,71 @@
+/* Cau 1 */
+h1 {
+    color: red;
+}
+
+.highlight {
+    color: green;
+}
+
+#special {
+    text-decoration: underline;
+}
+
+.box p {
+    background-color: yellow;
+}
+
+ul > li {
+    border: 2px solid #000;
+}
+
+/* Cau 2 */
+a:hover {
+    color: orange;
+}
+
+button:active {
+    background-color: green;
+}
+
+ul[class="list-2"] > li:first-child {
+    color: blue;
+}
+
+ol > li:last-child {
+    color: blueviolet;
+}
+
+ul[class="list-2"] > li:nth-child(odd) {
+    background-color: #555;
+}
+
+/* Câu 3 */
+h2::before {
+    content: "👉";
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+li::before {
+    content: "✔";
+    color: green;
+    font-weight: bold;
+    padding-right: 6px;
+}
+
+p::first-letter {
+    font-size: 30px;
+    color: red;
+}
+
+p::first-line {
+    background-color: yellow;
+}
+
+p::selection {
+    background-color: green;
+}
